@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            BIO-DATA
+
+        </title>
+
+    </head>
+    <body>
+        <h1 style = "text-align: center">MY BIODATA</h1>
+        <ol type = "1"><li><h2>MY PERSONAL INFORMATION</h2>
+            <ul type = "disc">
+            <li>NAME : SupriyaS</li>
+            <li>DATE OF BIRTH : 07/04/2008</li>
+            <li>GENDER : Female</li>
+            <li>NATIONALITY : Indian</li>
+            <li>RELIGION : Hindu</li>
+            <li>CASTE : Others</li>
+            <li>BLOOD GROUP : "A+ve"</li>
+            <li>LANGUAGES KNOWN : Tamil,English ,kannada ,hindi and Telugu </li>
+            <li>ADDRESS : #37/42 Girls high school backside chinna bargur,bargur.</li>
+            <li>PHONE NUMBER : 7829300121</li>
+            <li>E-MAIL ID : supriyasaravanan@gamil.com</li>
+            </ul>
+            </li>
+            <li><h2>EDUCATIONAL QUALIFICATION</h2>
+                <table border = "1">
+                    <thead>
+                        <tr>
+                            <th>LEVEL</th>
+                            <th>INSTITUTION</th>
+                            <th>YEAR OF PASSSING</th>
+                            <th>PERCENTAGE</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>SSLC/10th</td>
+                            <td>xxx higher secondary school</td>
+                            <td>2023</td>
+                            <td>91.8</td>
+                        </tr>
+                        <tr>
+                            <td>HSC/12th</td>
+                            <td>xxx higher secondary school</td>
+                            <td>2025</td>
+                            <td>93.5</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </li>
+            <li>
+                <h2>SKILLS</h2>
+                <ul type = "disc">
+                    <li>TECHICAL SKILL : C, C++, Python</li>
+                </ul>
+            </li>
+            <li>
+                <h2>HOBBIES AND INTEREST</h2>
+                <ol type = "i">
+                    <li>singing</li>
+                    <li>writing</li>
+                    <li>sleeping</li>
+                </ol>
+            </li>
+
+        </ol>
+        
+    </body>
+    
+</html>
